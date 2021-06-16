@@ -1,6 +1,6 @@
 # Zmiany w projekcie:
 - Odpowiedzi studentów też są przechowywane w bazie
-- Testy można tworzyć tylko raz przy dodawaniu (później brak edycji)
+- Testy można tworzyć tylko raz przy dodawaniu (później powinien być brak edycji)
 - Termin ma 3 stany
   - PENDING - tylko nauczyciel go widzi, studenci nie mogą korzystać
   - ACTIVE - Studenci mogą już pisać test
