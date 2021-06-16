@@ -4,10 +4,9 @@
 - Termin ma 3 stany
   - PENDING - tylko nauczyciel go widzi, studenci nie mogą korzystać
   - ACTIVE - Studenci mogą już pisać test
-  - FINISHED - Więcej odpowiedzi nie może zostać dodanych
+  - FINISHED - Więcej odpowiedzi nie może zostać dodanych, nauczyciel może oceniać pracę
 - W chwili przechodzenia ze stanu ACTIVE do FINISHED pytania zamknięte są automatycznie oceniane
 - Po zakończeniu testu na stronie student nie dostaje żadnej informacji zwrotnej, nawet o pytaniach zamkniętych
-- Pytania otwarte mogą być sprawdzane jedynie w stanie FINISHED
 
 # Do zrobienia
 - Importowanie / eksportowanie testów
