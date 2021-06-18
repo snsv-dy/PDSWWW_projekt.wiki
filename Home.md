@@ -9,6 +9,4 @@
 - Po zakończeniu testu na stronie student nie dostaje żadnej informacji zwrotnej, nawet o pytaniach zamkniętych
 
 # Do zrobienia
-- Importowanie / eksportowanie testów
-- Dodawanie testów
-- Strona po teście
+https://github.com/snsv-dy/PDSWWW_projekt/projects/1
